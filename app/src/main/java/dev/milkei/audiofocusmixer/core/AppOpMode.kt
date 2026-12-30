@@ -10,7 +10,7 @@ enum class AppOpMode(val cli: String) {
 
     companion object {
         private val OP_LINE = Regex(
-            "TAKE_AUDIO_FOCUS\\s*:\\s*([A-Za-z_]+)",
+            "TAKE_AUDIO_FOCUS\\s*(?::|=)\\s*([A-Za-z_]+)",
             RegexOption.IGNORE_CASE,
         )
 

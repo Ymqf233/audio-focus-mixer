@@ -14,6 +14,14 @@ class AppOpModeTest {
     }
 
     @Test
+    fun uidModeEqualsOutputIsDetected() {
+        assertEquals(
+            AppOpMode.IGNORE,
+            AppOpMode.parseRead("OK:Uid mode: TAKE_AUDIO_FOCUS=ignore; time=+2m0s"),
+        )
+    }
+
+    @Test
     fun absentOverrideUsesDefault() {
         assertEquals(AppOpMode.DEFAULT, AppOpMode.parseRead("OK:No operations."))
     }

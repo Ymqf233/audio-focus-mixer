@@ -30,7 +30,23 @@ class AppOpsUserService() : IAppOpsService.Stub() {
 
     private fun validPackage(name: String): Boolean = PACKAGE_NAME.matches(name)
 
-    private fun command(vararg arguments: String): String = try {
+    private fun command(vararg arguments: String): String {
+        val cmdResult = if (arguments.firstOrNull() == "appops") {
+            runCommand("cmd", "appops", *arguments.drop(1).toTypedArray())
+        } else {
+            null
+        }
+        if (cmdResult != null && !cmdResult.startsWith("ERR:")) return cmdResult
+
+        val directResult = runCommand(*arguments)
+        return if (directResult.startsWith("ERR:") && cmdResult != null) {
+            cmdResult
+        } else {
+            directResult
+        }
+    }
+
+    private fun runCommand(vararg arguments: String): String = try {
         val process = ProcessBuilder(*arguments).redirectErrorStream(true).start()
         if (!process.waitFor(10, TimeUnit.SECONDS)) {
             process.destroyForcibly()
