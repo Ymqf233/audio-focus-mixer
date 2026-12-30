@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Audio Focus Mixer</string>
+    <string name="app_name">AFM VivoFix</string>
     <string name="app_subtitle">기본 볼륨 패널은 그대로 두고 앱별 오디오 포커스를 제어해요.</string>
     <string name="intro">오디오 포커스 요청을 차단해 앱을 동시에 재생할 수 있도록 도와요. 변경 후에는 해당 앱의 재생을 다시 시작해주세요.</string>
     <string name="connection_ready">Shizuku가 연결됐어요</string>

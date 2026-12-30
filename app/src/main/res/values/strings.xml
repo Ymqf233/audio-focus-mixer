@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Audio Focus Mixer</string>
+    <string name="app_name">AFM VivoFix</string>
     <string name="app_subtitle">Per-app audio focus control without changing your volume panel.</string>
     <string name="intro">Allow supported apps to play together by blocking their audio focus requests. Restart playback after a change.</string>
     <string name="connection_ready">Shizuku connected</string>

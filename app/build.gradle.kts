@@ -40,7 +40,7 @@ android {
     namespace = "dev.milkei.audiofocusmixer"
     compileSdk = 36
     defaultConfig {
-        applicationId = "dev.milkei.audiofocusmixer"
+        applicationId = "dev.milkei.audiofocusmixer.vivo"
         minSdk = 26
         targetSdk = 36
         versionCode = 3
